@@ -1,0 +1,46 @@
+{
+  "name": "llm-number-guard",
+  "version": "0.1.0",
+  "description": "Stop LLM answers from inventing numbers: check every figure against the tool results it came from, and retry with feedback.",
+  "type": "module",
+  "main": "./dist/src/index.js",
+  "types": "./dist/src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/src/index.d.ts",
+      "import": "./dist/src/index.js"
+    }
+  },
+  "files": [
+    "dist/src"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepare": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test dist/test/*.test.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "keywords": [
+    "llm",
+    "hallucination",
+    "guardrails",
+    "ai-agents",
+    "tool-calling",
+    "claude",
+    "openai",
+    "typescript"
+  ],
+  "author": "Faheem Ahmed (https://faheemahmed210.github.io)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/FaheemAhmed210/llm-number-guard.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}
